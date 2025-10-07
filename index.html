@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <h1>Calculator</h1>
+    <div class="container">
+        
+
+        <table class="Calculator">
+    <tr>
+        <td colspan="4"><input type="text" id="display" readonly></td>
+    </tr>
+    <tr>
+        <td><button class="digit" value="9">9</button></td>
+        <td><button class="digit" value="8">8</button></td>
+        <td><button class="digit" value="7">7</button></td>
+        <td><button class="operator" data-operator="divide" value="/">/</button></td>
+    </tr>
+    <tr>
+        <td><button class="digit" value="6">6</button></td>
+        <td><button class="digit" value="5">5</button></td>
+        <td><button class="digit" value="4">4</button></td>
+        <td><button class="operator" data-operator="multiply" value="*">*</button></td>
+    </tr>
+    <tr>
+        <td><button class="digit" value="3">3</button></td>
+        <td><button class="digit" value="2">2</button></td>
+        <td><button class="digit" value="1">1</button></td>
+        <td><button class="operator" data-operator="subtract" value="-">-</button></td>
+    </tr>
+    <tr>
+        <td><button class="digit" value="0">0</button></td>
+        <td><button class="operator" data-operator="add" value="+">+</button></td>
+        <td><button class="decimal" value=".">.</button></td>
+        <td><button class="equals" value="=">=</button></td>
+    </tr>
+    <tr>
+        <td colspan="4"><button id="clear">CLEAR</button></td>
+    </tr>
+</table>
+        
+    </div>
+</body>
+</html>
+<script src="script.js"></script>

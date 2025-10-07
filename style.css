@@ -1,0 +1,28 @@
+table {
+    border: 1px solid black;
+    margin: auto;
+   
+}
+
+button {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: gainsboro;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+#display {
+    padding: 20px 30px;
+    width: 83%;
+    font-size: 24px;
+    border: 2px solid black;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover {
+    cursor: pointer;
+}
